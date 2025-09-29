@@ -7,7 +7,7 @@ import ProtectedRoute from "./components/ProtectedRoute.jsx";
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Navigate to="/login" />} /> {/* Redirect / to /login */}
+      <Route path="/" element={<Navigate to="/login" />} />
       <Route path="/register" element={<Register />} />
       <Route path="/login" element={<Login />} />
       <Route
@@ -18,7 +18,7 @@ function App() {
           </ProtectedRoute>
         }
       />
-      <Route path="*" element={<p className="text-center mt-20">Page Not Found</p>} /> {/* Fallback */}
+      <Route path="*" element={<p className="text-center mt-20">Page Not Found</p>} />
     </Routes>
   );
 }
